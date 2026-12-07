@@ -1,0 +1,21 @@
+[project]
+name = "study-buddy-ai"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-core>=1.9.2",
+    "langchain-groq>=1.2.1",
+    "langchain-tavily>=0.2.18",
+    "langgraph>=1.2.25",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
