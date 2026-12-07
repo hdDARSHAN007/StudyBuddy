@@ -2,7 +2,7 @@
 
 An AI tutor that explains homework step by step instead of just giving answers. It can do maths with a calculator tool, search the web for current information (with source links), and remember each conversation so follow-up questions work.
 
-Live demo: <add your Streamlit URL here>
+Live demo: <(https://studybuddy-mbxfnxkhzhphwzddamfu7y.streamlit.app/)>
 
 ## Features
 - Patient, step-by-step tutoring through a chat interface
